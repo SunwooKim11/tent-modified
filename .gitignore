@@ -1,0 +1,24 @@
+## General
+
+*.pyc
+__pycache__/
+.ropeproject/
+.venv/
+
+*.pkl
+*.npy
+
+*.ipynb_checkpoints
+
+.envrc
+
+## Project
+
+*.pth
+
+/notebooks/*wild.ipynb
+/experiments
+
+data/*
+ckpt/*
+*.pt
