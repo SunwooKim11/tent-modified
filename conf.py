@@ -52,7 +52,7 @@ _C.CORRUPTION.TYPE = ['gaussian_noise', 'shot_noise', 'impulse_noise',
 _C.CORRUPTION.SEVERITY = [5, 4, 3, 2, 1]
 
 # Number of examples to evaluate (10000 for all samples in CIFAR-10)
-_C.CORRUPTION.NUM_EX = 10000
+_C.CORRUPTION.NUM_EX = 10000 # 10,000: CIFAR test set의 example 수이지, Tent의 고정 평가 수나 iteration 수가 아닙니다.
 
 # ------------------------------- Batch norm options ------------------------ #
 _C.BN = CfgNode()

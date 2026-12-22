@@ -19,6 +19,10 @@ __pycache__/
 /notebooks/*wild.ipynb
 /experiments
 
-data/*
-ckpt/*
+# 대용량 모델 가중치 및 데이터 폴더 제외
 *.pt
+*.pth
+*.bin
+/data/
+/ckpt/
+ckpt/
